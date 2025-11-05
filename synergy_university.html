@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Московский университет Синергия</title>
+    <style>
+        /* Импорт шрифтов Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=Roboto:wght@300;400;500;700&family=Montserrat:wght@300;400;500;600;700&family=Source+Sans+Pro:wght@300;400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+            padding: 40px 0;
+        }
+
+        .header h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .header p {
+            font-size: 1.3rem;
+            font-weight: 300;
+            opacity: 0.9;
+        }
+
+        .main-content {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            margin-bottom: 30px;
+        }
+
+        .university-info {
+            margin-bottom: 40px;
+        }
+
+        .university-info h2 {
+            font-size: 2.5rem;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .info-card {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 5px solid #667eea;
+        }
+
+        .info-card h3 {
+            font-size: 1.5rem;
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .info-card p {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: #555;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 10px;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .fonts-section {
+            margin-top: 50px;
+        }
+
+        .fonts-section h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #2c3e50;
+            margin-bottom: 40px;
+            font-weight: 600;
+        }
+
+        .font-variants {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+        }
+
+        .font-variant {
+            border: 2px solid #e1e8ed;
+            border-radius: 10px;
+            padding: 25px;
+            transition: all 0.3s ease;
+        }
+
+        .font-variant:hover {
+            border-color: #667eea;
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.2);
+        }
+
+        .font-name {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .font-preview {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 5px;
+            margin-bottom: 15px;
+            border: 1px solid #dee2e6;
+        }
+
+        .font-sample {
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+            color: #333;
+        }
+
+        .font-weights {
+            display: flex;
+            gap: 15px;
+            font-size: 0.9rem;
+            justify-content: space-between;
+        }
+
+        .weight-light {
+            font-weight: 300;
+        }
+
+        .weight-regular {
+            font-weight: 400;
+        }
+
+        .weight-medium {
+            font-weight: 500;
+        }
+
+        .weight-semibold {
+            font-weight: 600;
+        }
+
+        .weight-bold {
+            font-weight: 700;
+        }
+
+        /* Варианты шрифтов */
+        .font-arial {
+            font-family: 'Arial', 'Helvetica', sans-serif;
+        }
+
+        .font-open-sans {
+            font-family: 'Open Sans', Arial, sans-serif;
+        }
+
+        .font-roboto {
+            font-family: 'Roboto', Arial, sans-serif;
+        }
+
+        .font-montserrat {
+            font-family: 'Montserrat', Arial, sans-serif;
+        }
+
+        .font-source-sans {
+            font-family: 'Source Sans Pro', Arial, sans-serif;
+        }
+
+        .font-poppins {
+            font-family: 'Poppins', Arial, sans-serif;
+        }
+
+        .contact-info {
+            background: #2c3e50;
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .contact-info h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .contact-details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .contact-item {
+            padding: 15px;
+        }
+
+        .footer {
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+            padding: 20px;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2.5rem;
+            }
+
+            .main-content {
+                padding: 25px;
+            }
+
+            .font-variants {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Московский университет Синергия</h1>
+            <p>Образовательная экосистема для всех возрастов</p>
+        </header>
+
+        <main class="main-content">
+            <section class="university-info">
+                <h2>Об Университете</h2>
+
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3>История</h3>
+                        <p>Университет «Синергия» основан в 1995 году как частное высшее учебное заведение. Сегодня это
+                            одна из крупнейших образовательных экосистем в России, объединяющая программы обучения для
+                            всех возрастов от школы до бизнес-образования.</p>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>Миссия</h3>
+                        <p>Готовить высококлассных специалистов, востребованных в России и за рубежом. Обеспечивать
+                            качественное образование с фокусом на практические навыки и погружение в профессию.</p>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>Международное сотрудничество</h3>
+                        <p>Университет сотрудничает с зарубежными партнерами из 15+ стран, включая программы обучения в
+                            Дубае, Китае и Сербии. Имеет аккредитацию Международной ассоциации MBA (AMBA).</p>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>Инновации</h3>
+                        <p>Пионер онлайн-образования в России с 1997 года. Создал первую российскую образовательную
+                            платформу e-education.ru. Статус Федеральной инновационной платформы с 2020 года.</p>
+                    </div>
+                </div>
+
+                <div class="stats">
+                    <div class="stat-item">
+                        <div class="stat-number">200,000</div>
+                        <div class="stat-label">Студентов</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">500,000</div>
+                        <div class="stat-label">Выпускников</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">1000+</div>
+                        <div class="stat-label">Образовательных программ</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">45</div>
+                        <div class="stat-label">Факультетов</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="fonts-section">
+                <h2>Варианты шрифтов для веб-страницы</h2>
+
+                <div class="font-variants">
+                    <div class="font-variant">
+                        <div class="font-name">Arial / Helvetica</div>
+                        <div class="font-preview font-arial">
+                            <div class="font-sample">Аа Бб Вв Гг Дд Ее Жж Зз Ии Йй Кк Лл Мм Нн Оо Пп Рр Сс Тт Уу Фф Хх
+                                Цц Чч Шш Щщ Ыы Ъъ Ьь Ээ Юю Яя</div>
+                            <div class="font-sample">ABCDEFGHIJKLMNOPQRSTUVWXYZ</div>
+                            <div class="font-sample">abcdefghijklmnopqrstuvwxyz</div>
+                            <div class="font-sample">Московский университет Синергия</div>
+                            <div class="font-sample">Современное образование для успешной карьеры</div>
+                        </div>
+                        <div class="font-weights">
+                            <span class="weight-light">Light</span>
+                            <span class="weight-regular">Regular</span>
+                            <span class="weight-semibold">SemiBold</span>
+                            <span class="weight-bold">Bold</span>
+                        </div>
+                    </div>
+
+                    <div class="font-variant">
+                        <div class="font-name">Open Sans</div>
+                        <div class="font-preview font-open-sans">
+                            <div class="font-sample">Аа Бб Вв Гг Дд Ее Жж Зз Ии Йй Кк Лл Мм Нн Оо Пп Рр Сс Тт Уу Фф Хх
+                                Цц Чч Шш Щщ Ыы Ъъ Ьь Ээ Юю Яя</div>
+                            <div class="font-sample">ABCDEFGHIJKLMNOPQRSTUVWXYZ</div>
+                            <div class="font-sample">abcdefghijklmnopqrstuvwxyz</div>
+                            <div class="font-sample">Московский университет Синергия</div>
+                            <div class="font-sample">Современное образование для успешной карьеры</div>
+                        </div>
+                        <div class="font-weights">
+                            <span class="weight-light">Light</span>
+                            <span class="weight-regular">Regular</span>
+                            <span class="weight-semibold">SemiBold</span>
+                            <span class="weight-bold">Bold</span>
+                        </div>
+                    </div>
+
+                    <div class="font-variant">
+                        <div class="font-name">Roboto</div>
+                        <div class="font-preview font-roboto">
+                            <div class="font-sample">Аа Бб Вв Гг Дд Ее Жж Зз Ии Йй Кк Лл Мм Нн Оо Пп Рр Сс Тт Уу Фф Хх
+                                Цц Чч Шш Щщ Ыы Ъъ Ьь Ээ Юю Яя</div>
+                            <div class="font-sample">ABCDEFGHIJKLMNOPQRSTUVWXYZ</div>
+                            <div class="font-sample">abcdefghijklmnopqrstuvwxyz</div>
+                            <div class="font-sample">Московский университет Синергия</div>
+                            <div class="font-sample">Современное образование для успешной карьеры</div>
+                        </div>
+                        <div class="font-weights">
+                            <span class="weight-light">Light</span>
+                            <span class="weight-regular">Regular</span>
+                            <span class="weight-medium">Medium</span>
+                            <span class="weight-bold">Bold</span>
+                        </div>
+                    </div>
+
+                    <div class="font-variant">
+                        <div class="font-name">Montserrat</div>
+                        <div class="font-preview font-montserrat">
+                            <div class="font-sample">Аа Бб Вв Гг Дд Ее Жж Зз Ии Йй Кк Лл Мм Нн Оо Пп Рр Сс Тт Уу Фф Хх
+                                Цц Чч Шш Щщ Ыы Ъъ Ьь Ээ Юю Яя</div>
+                            <div class="font-sample">ABCDEFGHIJKLMNOPQRSTUVWXYZ</div>
+                            <div class="font-sample">abcdefghijklmnopqrstuvwxyz</div>
+                            <div class="font-sample">Московский университет Синергия</div>
+                            <div class="font-sample">Современное образование для успешной карьеры</div>
+                        </div>
+                        <div class="font-weights">
+                            <span class="weight-light">Light</span>
+                            <span class="weight-regular">Regular</span>
+                            <span class="weight-semibold">SemiBold</span>
+                            <span class="weight-bold">Bold</span>
+                        </div>
+                    </div>
+
+                    <div class="font-variant">
+                        <div class="font-name">Source Sans Pro</div>
+                        <div class="font-preview font-source-sans">
+                            <div class="font-sample">Аа Бб Вв Гг Дд Ее Жж Зз Ии Йй Кк Лл Мм Нн Оо Пп Рр Сс Тт Уу Фф Хх
+                                Цц Чч Шш Щщ Ыы Ъъ Ьь Ээ Юю Яя</div>
+                            <div class="font-sample">ABCDEFGHIJKLMNOPQRSTUVWXYZ</div>
+                            <div class="font-sample">abcdefghijklmnopqrstuvwxyz</div>
+                            <div class="font-sample">Московский университет Синергия</div>
+                            <div class="font-sample">Современное образование для успешной карьеры</div>
+                        </div>
+                        <div class="font-weights">
+                            <span class="weight-light">Light</span>
+                            <span class="weight-regular">Regular</span>
+                            <span class="weight-semibold">SemiBold</span>
+                            <span class="weight-bold">Bold</span>
+                        </div>
+                    </div>
+
+                    <div class="font-variant">
+                        <div class="font-name">Poppins</div>
+                        <div class="font-preview font-poppins">
+                            <div class="font-sample">Аа Бб Вв Гг Дд Ее Жж Зз Ии Йй Кк Лл Мм Нн Оо Пп Рр Сс Тт Уу Фф Хх
+                                Цц Чч Шш Щщ Ыы Ъъ Ьь Ээ Юю Яя</div>
+                            <div class="font-sample">ABCDEFGHIJKLMNOPQRSTUVWXYZ</div>
+                            <div class="font-sample">abcdefghijklmnopqrstuvwxyz</div>
+                            <div class="font-sample">Московский университет Синергия</div>
+                            <div class="font-sample">Современное образование для успешной карьеры</div>
+                        </div>
+                        <div class="font-weights">
+                            <span class="weight-light">Light</span>
+                            <span class="weight-regular">Regular</span>
+                            <span class="weight-semibold">SemiBold</span>
+                            <span class="weight-bold">Bold</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="contact-info">
+                <h3>Контактная информация</h3>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <strong>Адрес:</strong><br>
+                        Ленинградский просп., 80 Б корпус 5, Москва
+                    </div>
+                    <div class="contact-item">
+                        <strong>Телефон:</strong><br>
+                        +7 7 800 100-00-11
+
+                    </div>
+                    <div class="contact-item">
+                        <strong>Email:</strong><br>
+                        synergy@synergy.ru
+                    </div>
+                    <div class="contact-item">
+                        <strong>Режим работы:</strong><br>
+                        Пн-Пт: 09:00–20:00<br>
+                        Сб: 10:00–19:00<br>
+                        Вс: 10:00–17:00
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2025 Создано в рамках практической работы. Автор Леонид Чупахин</p>
+        </footer>
+    </div>
+</body>
+
+</html>

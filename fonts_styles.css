@@ -1,0 +1,273 @@
+/* Стили шрифтов для Московского университета Синергия */
+
+/* Импорт веб-шрифтов Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=Roboto:wght@300;400;500;700&family=Montserrat:wght@300;400;500;600;700&family=Source+Sans+Pro:wght@300;400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Вариант 1: Arial/Helvetica - классический корпоративный шрифт */
+.font-arial {
+    font-family: 'Arial', 'Helvetica', sans-serif;
+    font-feature-settings: "kern" 1, "liga" 1;
+    text-rendering: optimizeLegibility;
+}
+
+.font-arial-light {
+    font-weight: 300;
+    letter-spacing: 0.025em;
+}
+
+.font-arial-regular {
+    font-weight: 400;
+    letter-spacing: 0;
+}
+
+.font-arial-semibold {
+    font-weight: 600;
+    letter-spacing: 0.025em;
+}
+
+.font-arial-bold {
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+/* Вариант 2: Open Sans - современный читаемый шрифт */
+.font-open-sans {
+    font-family: 'Open Sans', Arial, sans-serif;
+    font-feature-settings: "kern" 1, "liga" 1;
+    text-rendering: optimizeLegibility;
+}
+
+.font-open-sans-light {
+    font-weight: 300;
+    letter-spacing: 0.025em;
+}
+
+.font-open-sans-regular {
+    font-weight: 400;
+    letter-spacing: 0.01em;
+}
+
+.font-open-sans-semibold {
+    font-weight: 600;
+    letter-spacing: 0.025em;
+}
+
+.font-open-sans-bold {
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+/* Вариант 3: Roboto - материальный дизайн от Google */
+.font-roboto {
+    font-family: 'Roboto', Arial, sans-serif;
+    font-feature-settings: "kern" 1, "liga" 1;
+    text-rendering: optimizeLegibility;
+}
+
+.font-roboto-light {
+    font-weight: 300;
+    letter-spacing: 0.025em;
+}
+
+.font-roboto-regular {
+    font-weight: 400;
+    letter-spacing: 0.01em;
+}
+
+.font-roboto-medium {
+    font-weight: 500;
+    letter-spacing: 0.025em;
+}
+
+.font-roboto-bold {
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+/* Вариант 4: Montserrat - элегантный шрифт для заголовков */
+.font-montserrat {
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-feature-settings: "kern" 1, "liga" 1;
+    text-rendering: optimizeLegibility;
+}
+
+.font-montserrat-light {
+    font-weight: 300;
+    letter-spacing: 0.025em;
+}
+
+.font-montserrat-regular {
+    font-weight: 400;
+    letter-spacing: 0.01em;
+}
+
+.font-montserrat-semibold {
+    font-weight: 600;
+    letter-spacing: 0.025em;
+}
+
+.font-montserrat-bold {
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+/* Вариант 5: Source Sans Pro - профессиональный шрифт от Adobe */
+.font-source-sans {
+    font-family: 'Source Sans Pro', Arial, sans-serif;
+    font-feature-settings: "kern" 1, "liga" 1;
+    text-rendering: optimizeLegibility;
+}
+
+.font-source-sans-light {
+    font-weight: 300;
+    letter-spacing: 0.025em;
+}
+
+.font-source-sans-regular {
+    font-weight: 400;
+    letter-spacing: 0.01em;
+}
+
+.font-source-sans-semibold {
+    font-weight: 600;
+    letter-spacing: 0.025em;
+}
+
+.font-source-sans-bold {
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+/* Вариант 6: Poppins - современный геометрический шрифт */
+.font-poppins {
+    font-family: 'Poppins', Arial, sans-serif;
+    font-feature-settings: "kern" 1, "liga" 1;
+    text-rendering: optimizeLegibility;
+}
+
+.font-poppins-light {
+    font-weight: 300;
+    letter-spacing: 0.025em;
+}
+
+.font-poppins-regular {
+    font-weight: 400;
+    letter-spacing: 0.01em;
+}
+
+.font-poppins-semibold {
+    font-weight: 600;
+    letter-spacing: 0.025em;
+}
+
+.font-poppins-bold {
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+/* Специальные классы для Московского университета Синергия */
+.university-title {
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-weight: 700;
+    font-size: 2.5rem;
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 1rem;
+    letter-spacing: 0.02em;
+}
+
+.university-subtitle {
+    font-family: 'Open Sans', Arial, sans-serif;
+    font-weight: 300;
+    font-size: 1.2rem;
+    color: #7f8c8d;
+    text-align: center;
+    letter-spacing: 0.05em;
+}
+
+.university-body-text {
+    font-family: 'Open Sans', Arial, sans-serif;
+    font-weight: 400;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #555;
+}
+
+.university-nav {
+    font-family: 'Source Sans Pro', Arial, sans-serif;
+    font-weight: 500;
+    font-size: 1rem;
+    letter-spacing: 0.025em;
+}
+
+.university-stats {
+    font-family: 'Roboto', Arial, sans-serif;
+    font-weight: 500;
+    font-size: 1.1rem;
+    color: white;
+}
+
+/* Респонсивные стили для шрифтов */
+@media (max-width: 768px) {
+    .university-title {
+        font-size: 2rem;
+    }
+    
+    .university-subtitle {
+        font-size: 1rem;
+    }
+    
+    .university-body-text {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .university-title {
+        font-size: 1.5rem;
+    }
+    
+    .university-subtitle {
+        font-size: 0.9rem;
+    }
+    
+    .university-body-text {
+        font-size: 0.95rem;
+    }
+}
+
+/* Анимации для улучшения UX */
+.font-fade-in {
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Стили для печати */
+@media print {
+    .font-arial,
+    .font-open-sans,
+    .font-roboto,
+    .font-montserrat,
+    .font-source-sans,
+    .font-poppins {
+        font-family: 'Times New Roman', serif;
+    }
+    
+    .university-title {
+        font-size: 1.8rem;
+    }
+    
+    .university-subtitle {
+        font-size: 1rem;
+    }
+}
